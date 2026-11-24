@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "exness": {
+      "command": ".venv/bin/python",
+      "args": ["-m", "exness_mcp.server"],
+      "env": {
+        "METAAPI_TOKEN": "${METAAPI_TOKEN}",
+        "METAAPI_ACCOUNT_ID": "${METAAPI_ACCOUNT_ID}",
+        "METAAPI_REGION": "${METAAPI_REGION:-new-york}",
+        "EXNESS_ALLOW_TRADING": "${EXNESS_ALLOW_TRADING:-false}",
+        "EXNESS_MAX_VOLUME": "${EXNESS_MAX_VOLUME:-1.0}"
+      }
+    }
+  }
+}
