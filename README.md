@@ -1,5 +1,10 @@
-# Jes-s-Ram-rez-Cruz
-Creator
+# Jesús Ramírez Cruz
+
+Repositorio de herramientas propias para trabajar con Claude.
+
+| Proyecto | Qué hace |
+| --- | --- |
+| [`exness_mcp`](exness_mcp/server.py) | Conecta Claude con una cuenta Exness (MetaTrader 4/5) para consultar y operar. |
 
 ## Exness para Claude (servidor MCP)
 
@@ -18,6 +23,8 @@ MetaApi mantiene un terminal MetaTrader en la nube conectado a tu cuenta y lo ex
 | `get_price`: bid/ask actual | `close_positions_by_symbol` |
 | `get_symbol_spec`, `list_symbols` | `modify_order`, `cancel_order` |
 | `get_candles`: velas históricas | |
+| `calculate_position_size`: lotes según % de riesgo y SL | |
+| `get_server_status`: configuración activa (sin llamar a MetaApi) | |
 
 Protecciones: el trading viene **desactivado** por defecto, cada orden se limita a
 `EXNESS_MAX_VOLUME` lotes (1.0 por defecto) y Claude Code pide permiso antes de cada llamada.
@@ -78,8 +85,18 @@ No subas nunca tu token al repositorio.
 ### Ejemplos
 
 - «¿Cuál es mi saldo y margen libre en Exness?»
+- «¿Cuántos lotes de XAUUSD puedo comprar arriesgando un 1 % con el stop en 2600?»
 - «Muéstrame mis posiciones abiertas y el beneficio total.»
 - «Compra 0.01 lotes de EURUSD con SL en 1.0500 y TP en 1.0700.»
 - «Mueve el stop loss de mi posición de oro a break-even.»
+
+### Pruebas
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/python -m pytest -q
+```
+
+Las pruebas no se conectan a MetaApi y se ejecutan también en GitHub Actions en cada push.
 
 > Operar con apalancamiento conlleva un riesgo alto de pérdida. Revisa siempre cada orden antes de aprobarla.

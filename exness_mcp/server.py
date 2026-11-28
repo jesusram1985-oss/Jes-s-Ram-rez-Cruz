@@ -21,12 +21,23 @@ from typing import Any, Literal
 
 import httpx
 from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
 
 TOKEN = os.environ.get("METAAPI_TOKEN", "")
 ACCOUNT_ID = os.environ.get("METAAPI_ACCOUNT_ID", "")
 REGION = os.environ.get("METAAPI_REGION", "new-york")
 ALLOW_TRADING = os.environ.get("EXNESS_ALLOW_TRADING", "false").lower() in ("1", "true", "yes", "si", "sí")
-MAX_VOLUME = float(os.environ.get("EXNESS_MAX_VOLUME", "1.0"))
+
+
+def _env_float(name: str, default: float) -> float:
+    raw = os.environ.get(name, "")
+    try:
+        return float(raw) if raw.strip() else default
+    except ValueError:
+        return default
+
+
+MAX_VOLUME = _env_float("EXNESS_MAX_VOLUME", 1.0)
 
 CLIENT_API = f"https://mt-client-api-v1.{REGION}.agiliumtrade.ai"
 MARKET_DATA_API = f"https://mt-market-data-client-api-v1.{REGION}.agiliumtrade.ai"
@@ -45,8 +56,8 @@ mcp = MCPServer(
 )
 
 
-class ExnessError(RuntimeError):
-    pass
+class ExnessError(ToolError):
+    """Error que se muestra tal cual a Claude (no se trata como un fallo interno)."""
 
 
 def _account_path() -> str:
@@ -59,8 +70,16 @@ def _account_path() -> str:
 
 async def _request(method: str, base: str, path: str, **kwargs: Any) -> Any:
     headers = {"auth-token": TOKEN, "Accept": "application/json"}
-    async with httpx.AsyncClient(base_url=base, headers=headers, timeout=60) as client:
-        resp = await client.request(method, path, **kwargs)
+    try:
+        async with httpx.AsyncClient(base_url=base, headers=headers, timeout=60) as client:
+            resp = await client.request(method, path, **kwargs)
+    except httpx.TimeoutException as exc:
+        raise ExnessError(
+            "MetaApi no respondió a tiempo. Si era una orden, revisa posiciones/órdenes "
+            "antes de reintentar: pudo haberse ejecutado."
+        ) from exc
+    except httpx.RequestError as exc:
+        raise ExnessError(f"No se pudo conectar con MetaApi ({REGION}): {exc}") from exc
     if resp.status_code >= 400:
         try:
             detail = resp.json()
@@ -163,6 +182,107 @@ async def get_candles(symbol: str, timeframe: str = "1h", limit: int = 100, star
         limit=min(limit, 1000),
         startTime=start_time,
     )
+
+
+@mcp.tool(
+    description=(
+        "Estado de la configuración del servidor: si el trading está habilitado, volumen "
+        "máximo por orden, región de MetaApi y si hay credenciales. No contacta con MetaApi."
+    )
+)
+async def get_server_status() -> dict[str, Any]:
+    return {
+        "trading_enabled": ALLOW_TRADING,
+        "max_volume_lots": MAX_VOLUME,
+        "region": REGION,
+        "token_configured": bool(TOKEN),
+        "account_id_configured": bool(ACCOUNT_ID),
+    }
+
+
+def _size_position(
+    *,
+    balance: float,
+    risk_percent: float,
+    entry: float,
+    stop_loss: float,
+    tick_size: float,
+    tick_value: float,
+    min_volume: float,
+    max_volume: float,
+    volume_step: float,
+) -> dict[str, Any]:
+    """Calcula el volumen en lotes para arriesgar `risk_percent` del saldo hasta el SL."""
+    if risk_percent <= 0 or risk_percent > 100:
+        raise ExnessError("risk_percent debe estar entre 0 y 100.")
+    distance = abs(entry - stop_loss)
+    if distance <= 0:
+        raise ExnessError("El stop loss debe ser distinto del precio de entrada.")
+    if tick_size <= 0 or tick_value <= 0:
+        raise ExnessError("La especificación del símbolo no trae tickSize/tickValue válidos.")
+    risk_amount = balance * risk_percent / 100
+    loss_per_lot = distance / tick_size * tick_value
+    raw = risk_amount / loss_per_lot
+    step = volume_step if volume_step > 0 else 0.01
+    volume = int(raw / step + 1e-9) * step
+    volume = round(min(volume, max_volume, MAX_VOLUME), 8)
+    notes = []
+    if volume < min_volume:
+        notes.append(
+            f"El riesgo pedido da {raw:.4f} lotes, por debajo del mínimo del símbolo ({min_volume}). "
+            "Amplía el riesgo o acerca el stop loss."
+        )
+        volume = 0.0
+    if raw > MAX_VOLUME:
+        notes.append(f"Limitado por EXNESS_MAX_VOLUME ({MAX_VOLUME} lotes).")
+    return {
+        "volume_lots": volume,
+        "risk_amount": round(risk_amount, 2),
+        "actual_risk": round(volume * loss_per_lot, 2),
+        "stop_distance": distance,
+        "loss_per_lot_at_sl": round(loss_per_lot, 2),
+        "notes": notes,
+    }
+
+
+@mcp.tool(
+    description=(
+        "Calcula cuántos lotes abrir para arriesgar `risk_percent` % del saldo si salta el "
+        "stop loss. Si no se indica `entry`, usa el precio actual (ask para buy, bid para sell). "
+        "Solo calcula; no abre ninguna orden."
+    )
+)
+async def calculate_position_size(
+    symbol: str,
+    side: Literal["buy", "sell"],
+    stop_loss: float,
+    risk_percent: float = 1.0,
+    entry: float | None = None,
+) -> dict[str, Any]:
+    account = await _get("/account-information")
+    spec = await _get(f"/symbols/{symbol}/specification")
+    price = await _get(f"/symbols/{symbol}/current-price")
+    if entry is None:
+        entry = price["ask"] if side == "buy" else price["bid"]
+    if (side == "buy" and stop_loss >= entry) or (side == "sell" and stop_loss <= entry):
+        raise ExnessError(
+            "El stop loss está del lado equivocado: en una compra va por debajo de la entrada "
+            "y en una venta por encima."
+        )
+    tick_value = price.get("lossTickValue") or price.get("profitTickValue") or 0
+    result = _size_position(
+        balance=float(account.get("balance", 0)),
+        risk_percent=risk_percent,
+        entry=float(entry),
+        stop_loss=stop_loss,
+        tick_size=float(spec.get("tickSize", 0)),
+        tick_value=float(tick_value),
+        min_volume=float(spec.get("minVolume", 0.01)),
+        max_volume=float(spec.get("maxVolume", MAX_VOLUME)),
+        volume_step=float(spec.get("volumeStep", 0.01)),
+    )
+    result.update({"symbol": symbol, "side": side, "entry": entry, "currency": account.get("currency")})
+    return result
 
 
 # --------------------------------------------------------------------------
