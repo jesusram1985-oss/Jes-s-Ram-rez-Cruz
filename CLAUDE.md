@@ -26,6 +26,15 @@ planner, architect, code-explorer, code-reviewer, security-reviewer, tdd-guide,
 build-error-resolver, refactor-cleaner, doc-updater, e2e-runner,
 silent-failure-hunter, performance-optimizer, typescript-reviewer.
 
+## Herramientas propias del proyecto (Python)
+
+- `exness_mcp/`: servidor MCP de Exness vía MetaApi, registrado en `.mcp.json`. Necesita
+  `METAAPI_TOKEN` y `METAAPI_ACCOUNT_ID`; el trading está desactivado salvo
+  `EXNESS_ALLOW_TRADING=true`. Antes de cualquier orden, confirma con el usuario.
+- `.claude/skills/clips-virales/`: clips verticales con subtítulos (ffmpeg + faster-whisper).
+  Los vídeos generados van en `clips/`, que está en `.gitignore`.
+- Entorno: `.venv` con `requirements.txt` y `.claude/skills/clips-virales/requirements.txt`.
+
 ## Qué NO se incluyó (a propósito)
 
 - Los hooks de ECC: dependen de scripts de Node del plugin y ralentizan cada acción.

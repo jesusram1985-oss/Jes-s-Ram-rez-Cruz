@@ -1,6 +1,32 @@
 # Jes-s-Ram-rez-Cruz
 Creator
 
+## Contenido
+
+- **[Exness para Claude](#exness-para-claude-servidor-mcp)**: servidor MCP para consultar y operar una cuenta Exness (MT5) desde Claude.
+- **[Clips virales](#clips-virales-skill)**: skill que convierte vídeos largos en clips verticales con subtítulos.
+- **ECC (Everything Claude Code)**: agentes, comandos y skills de desarrollo en `.claude/` (ver `CLAUDE.md`).
+
+## Clips virales (skill)
+
+Skill de Claude Code en `.claude/skills/clips-virales/`. Le das un vídeo largo (podcast, entrevista,
+directo, vídeo propio de YouTube) y Claude:
+
+1. Lo transcribe con tiempos por palabra (`faster-whisper`).
+2. Elige los mejores momentos (gancho en los primeros 3 s, se entienden solos, 20–60 s) y te los muestra en una tabla.
+3. Corta cada clip en vertical 9:16 (1080×1920) con subtítulos estilo TikTok (palabra activa resaltada) y un título gancho arriba.
+4. Escribe título, descripción y hashtags para publicar.
+
+Instalación (una vez; necesitas `ffmpeg` instalado):
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r .claude/skills/clips-virales/requirements.txt
+```
+
+Uso: abre Claude Code en este repo y pide, por ejemplo, «Saca 5 clips virales de `mi-podcast.mp4`».
+Los clips se guardan en `clips/` (no se suben al repositorio).
+
 ## Exness para Claude (servidor MCP)
 
 Servidor MCP que conecta Claude con tu cuenta **Exness** (MetaTrader 4/5) a través de
