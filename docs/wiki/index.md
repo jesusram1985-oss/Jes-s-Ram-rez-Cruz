@@ -10,7 +10,7 @@ y lo actualiza en cada ingesta. Una línea por página.
 
 ## Países y pagos
 
-- [Pagos en Colombia](paginas/pagos-colombia.md): ePayco, PayPal y Wompi; secretos y cómo se confirma un pago.
+- [Pagos en Colombia](paginas/pagos-colombia.md): ePayco (pesos) + PayPal (dólares); secretos y cómo se confirma un pago.
 
 ## Fuentes
 

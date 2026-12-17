@@ -12,3 +12,7 @@ de Colombia de las fases 2b y 3b.
 ## [2026-12-17] decisión | Herramientas de IA
 Se agregan grill-me (Matt Pocock) y esta wiki al repo, y gstack (Garry Tan) en el PC.
 pstack se deja para después porque se cruza con gstack y ECC.
+
+## [2026-12-17] decisión | Pagos en Colombia: ePayco + PayPal
+Se confirma ePayco para pesos y PayPal para dólares. Wompi queda descartado y la guía
+de la fase 3b, vieja. Se resuelve la contradicción de la página de pagos.
