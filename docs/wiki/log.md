@@ -1,0 +1,14 @@
+# Bitácora de la wiki
+
+Registro cronológico, solo se agrega al final. Cada entrada empieza con
+`## [AAAA-MM-DD] tipo | título` (tipo: ingesta, consulta, lint, decisión),
+así `grep "^## \[" docs/wiki/log.md | tail -5` muestra las últimas cinco.
+
+## [2026-12-17] ingesta | Creación de la wiki
+Se crea la wiki con el patrón LLM Wiki de Karpathy. Páginas iniciales:
+proyecto, herramientas-ia y pagos-colombia, a partir de las guías de despliegue
+de Colombia de las fases 2b y 3b.
+
+## [2026-12-17] decisión | Herramientas de IA
+Se agregan grill-me (Matt Pocock) y esta wiki al repo, y gstack (Garry Tan) en el PC.
+pstack se deja para después porque se cruza con gstack y ECC.
