@@ -16,3 +16,9 @@ pstack se deja para después porque se cruza con gstack y ECC.
 ## [2026-12-17] decisión | Pagos en Colombia: ePayco + PayPal
 Se confirma ePayco para pesos y PayPal para dólares. Wompi queda descartado y la guía
 de la fase 3b, vieja. Se resuelve la contradicción de la página de pagos.
+
+## [2026-12-18] ingesta | FLUYE SPORT 360: plan inicial y estudio de ChatGPT
+Se guardan el plan inicial y el estudio de viabilidad de ChatGPT en fuentes/. Claude verifica
+precios de API-Football, FootyStats, Outlier y Props.cash, y los términos de licencia de
+API-Football. Nueva página fluye-sport-360 con la versión unificada y 8 correcciones.
+Veredicto: GO para validar con $500.000; NO-GO para programar la app todavía.

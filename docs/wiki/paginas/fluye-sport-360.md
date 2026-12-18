@@ -1,0 +1,66 @@
+# FLUYE SPORT 360
+
+Unidad de negocio digital de FLUYE: inteligencia deportiva (estadísticas explicadas con IA, en español).
+Finanzas separadas del gimnasio. Sin apuestas ni custodia de fondos.
+
+Fuentes: [plan inicial](../fuentes/2026-12-18-fluye-sport-360-plan-inicial.md) ·
+[estudio de ChatGPT](../fuentes/2026-12-18-fluye-sport-360-estudio-chatgpt.md).
+Relacionado: [Pagos en Colombia](pagos-colombia.md).
+
+## Estado (18-12-2026)
+
+Fase 01, investigación. **Veredicto unificado (Claude + ChatGPT): GO para validar la demanda
+con $500.000 COP. NO-GO todavía para programar la app.** No se ha gastado ni contratado nada.
+
+## En qué coinciden Claude y ChatGPT
+
+- Nicho: fútbol colombiano (Liga BetPlay) y rendimiento individual. No competir en marcadores ni noticias.
+- Primero landing page + informes de muestra + canal (Telegram/WhatsApp). La app, después.
+- La IA explica datos con fuente y fecha; nunca promete resultados ni ganancias.
+- Nada de publicidad ni afiliación de casas de apuestas al inicio.
+- Empezar en web, no en App Store / Google Play.
+- Política de datos (Ley 1581 de 2012) publicada antes de captar el primer correo.
+- El riesgo principal no es programar, es que la gente pague teniendo opciones gratis.
+
+## Datos verificados por Claude (18-12-2026)
+
+| Dato | Valor | Fuente |
+|---|---|---|
+| API-Football (API-Sports) | Free 100 consultas/día (temporadas limitadas); Pro US$16/mes (7.500/día); Ultra US$26; Mega US$36. Sin IVA. Todos los planes traen todas las ligas | api-football.com/pricing |
+| API-Football: forma de pago | Prepago, sin renovación automática y **sin reembolso** | api-football.com/terms |
+| API-Football: licencia | Permite hacer apps y webs con los datos, pero **no da licencia para publicarlos**: los permisos los da el dueño de los derechos (liga o federación). Escudos y fotos, igual | api-football.com/terms |
+| FootyStats Premium | £19,99/mes en promoción (precio normal £26,99) | footystats.org/premium |
+| Outlier Premium | US$19,99/mes | help.outlier.bet |
+| Props.cash | ~US$19,99/mes; US$199,99/año en App Store | xclsvmedia.com, foxdata.com (fuentes secundarias) |
+| Publicidad de apuestas | Los terceros solo pueden firmar publicidad o patrocinio con operadores autorizados por Coljuegos | olartemoure.com (fuente secundaria; confirmar en coljuegos.gov.co) |
+
+## Correcciones al estudio de ChatGPT
+
+1. **La API cuesta mucho menos de lo estimado.** ChatGPT puso un tope de $150.000/mes; API-Football Pro
+   cuesta US$16/mes (unos $65.000 COP, según la tasa del día). La reserva de $100.000 alcanza para un mes de prueba.
+2. **El riesgo legal más grande es la licencia de datos, no Coljuegos.** La API no da derechos para
+   publicar datos de la Liga BetPlay. Hay que preguntarle a Dimayor antes de vender, y no usar escudos.
+   Durante la validación: análisis propios y texto, sin tablas masivas de datos crudos ni logos.
+3. **Pagos: ePayco + PayPal, no Wompi.** Ya está decidido en [Pagos en Colombia](pagos-colombia.md).
+4. **Hay un descuadre de presupuesto.** El plan de 6 semanas usa los $500.000 completos y además suma
+   $50.000 de prototipo aparte. La API se paga con la reserva.
+5. **Los precios están muy por debajo de la competencia.** Pro a $29.900 COP es más o menos un tercio de lo que
+   cobran FootyStats, Outlier y Props.cash (~US$20). Hay margen para cobrar más si la calidad lo justifica.
+6. Se quita "nuestra experiencia en baloncesto y béisbol" y "usuarios dominicanos": no son datos del proyecto.
+7. Módulos con nombre en español (Análisis del partido, Jugador, Equipo, Comparador 360), porque el idioma es español.
+8. En los anuncios pagados no usar "pronósticos" ni "apuestas": Meta y Google los tratan como juego y los frenan.
+
+## Cifras de trabajo (propuestas, no cotizaciones)
+
+- Planes: Fundadores $14.900; Pro $29.900. Lanzar solo uno.
+- Equilibrio: 56 suscriptores con $1.500.000/mes de gastos fijos (112 con $3.000.000). Las cuentas de ChatGPT están bien.
+- Regla de salida: GO con ≥10 clientes de pago + uso recurrente + datos licenciables; PIVOT si hay interés
+  sin pago; STOP si no hay demanda, el CAC pasa de $40.000 o los datos no se pueden licenciar.
+
+## Pendiente
+
+- Buscar "FLUYE SPORT 360" en SIPI (sipi.sic.gov.co) y las tarifas SIC 2026.
+- Confirmar en la API (endpoint `leagues`) qué tan completa es la Liga BetPlay: jugadores, estadísticas, temporadas.
+- Preguntar a Dimayor por los derechos de datos para un producto de pago.
+- Confirmar los códigos CIIU con la contadora.
+- Leer la resolución de publicidad en coljuegos.gov.co.
