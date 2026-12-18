@@ -46,3 +46,7 @@ Investigado: cobertura de la liga en API-Football, código CIIU 6399 y normas de
 ## [2026-12-18] decisión | FLUYE SPORT 360: hoja de registros creada
 Hoja de Google con resumen automático. El script ahora evita correos repetidos y escrituras simultáneas.
 Pendiente: que Jesús publique el script y pase la URL.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: registros automáticos en Vercel
+Se cambió Apps Script por una función de Vercel con almacenamiento privado: no necesita pasos de Jesús.
+Probado de punta a punta. Arreglado un error de la hoja: las fórmulas dejaban de contar al agregar filas.

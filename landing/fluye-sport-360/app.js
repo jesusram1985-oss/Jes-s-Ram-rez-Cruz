@@ -1,7 +1,7 @@
 import { validarRegistro, normalizarRegistro, mensajeWhatsApp } from './registro.js'
 
-// URL de la app web de Google Apps Script (ver README). Vacía = el registro se envía por WhatsApp.
-const ENDPOINT = ''
+// Función de Vercel que guarda el registro (api/registro.js). Vacía = el registro se envía por WhatsApp.
+const ENDPOINT = '/api/registro'
 const WHATSAPP = '573147089359'
 
 const form = document.querySelector('#registro')
@@ -35,13 +35,12 @@ function avisar(texto, tipo) {
 
 async function enviar(registro) {
   const origen = new URLSearchParams(location.search).get('utm_source') ?? 'directo'
-  // text/plain evita el preflight CORS que Apps Script no responde.
-  await fetch(ENDPOINT, {
+  const respuesta = await fetch(ENDPOINT, {
     method: 'POST',
-    mode: 'no-cors',
-    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ ...registro, origen }),
   })
+  if (!respuesta.ok) throw new Error(`Registro rechazado (${respuesta.status})`)
 }
 
 form.addEventListener('submit', async (evento) => {
@@ -70,7 +69,9 @@ form.addEventListener('submit', async (evento) => {
     form.reset()
     avisar('¡Listo! Tu cupo de fundador está reservado. Te escribimos pronto.', 'ok')
   } catch {
-    avisar('No pudimos guardar tu registro. Inténtalo de nuevo o escríbenos por WhatsApp.', 'error')
+    // Plan B: si el guardado falla, el registro sigue por WhatsApp para no perder el cupo.
+    avisar('No pudimos guardar tu registro. Te llevamos a WhatsApp para que no pierdas tu cupo.', 'error')
+    location.assign(mensajeWhatsApp(registro, WHATSAPP))
   } finally {
     boton.disabled = false
   }

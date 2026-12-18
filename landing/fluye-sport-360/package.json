@@ -4,5 +4,11 @@
   "type": "module",
   "scripts": {
     "test": "node --test"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@vercel/blob": "3.0.0"
   }
 }

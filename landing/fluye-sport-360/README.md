@@ -1,7 +1,7 @@
 # Landing de FLUYE SPORT 360
 
 Página estática para la semana 1 de la validación (ver `docs/wiki/paginas/fluye-sport-360.md`).
-Sin dependencias ni build: HTML, CSS y JavaScript.
+HTML, CSS y JavaScript sin build. Una sola dependencia (`@vercel/blob`) para guardar los registros.
 
 ## Archivos
 
@@ -14,7 +14,10 @@ Sin dependencias ni build: HTML, CSS y JavaScript.
 | `styles.css` | Estilos (paleta MOYETOS, Outfit + Manrope) |
 | `registro.js` | Validación del formulario, sin DOM (se prueba) |
 | `app.js` | Conecta el formulario con la página |
-| `apps-script/registro.gs` | Guarda los registros en Google Sheets |
+| `recepcion.js` | Revisión de cada registro en el servidor, sin red (se prueba) |
+| `api/registro.js` | Función de Vercel que guarda cada registro en Vercel Blob (privado) |
+| `api/exportar.js` | Entrega los registros como filas; solo en vistas previas protegidas |
+| `apps-script/registro.gs` | Ruta anterior con Google Apps Script (no se usa) |
 | `vercel.json` | Encabezados de seguridad (CSP y otros) |
 
 ## Probar
@@ -31,21 +34,15 @@ Luego abrir http://localhost:8080.
 
 ## Cómo se guardan los registros
 
-Mientras `ENDPOINT` en `app.js` esté vacío, el formulario abre WhatsApp con los datos y la persona
-envía el mensaje. Para guardarlos automáticamente en una hoja de Google:
+1. El formulario envía los datos a `/api/registro` (misma página, sin servicios externos en el navegador).
+2. La función revisa el origen, el tamaño y los datos, descarta bots y guarda un archivo privado por
+   correo en el almacenamiento Blob «fluye-sport-360-registros». Un correo repetido no se guarda dos veces.
+3. Para pasarlos a la hoja «FLUYE SPORT 360 · Registros de fundadores»: publicar una vista previa
+   (sin `target: production`) y leer `/api/exportar` con una sesión de Vercel. Devuelve filas listas
+   para la pestaña Registros. Escribirlas en filas fijas (no "agregar filas") para no mover fórmulas.
+4. Si el guardado falla, el formulario lleva a la persona a WhatsApp con sus datos.
 
-1. Abrir la hoja "FLUYE SPORT 360 · Registros de fundadores" en Google Drive (ya creada, con las
-   pestañas Resumen y Registros).
-2. Extensiones → Apps Script. Borrar lo que haya, pegar el contenido de `apps-script/registro.gs` y guardar.
-3. Implementar → Nueva implementación → tipo "Aplicación web".
-   Ejecutar como: yo. Quién tiene acceso: cualquier usuario.
-   Google pide autorizar el acceso a la hoja: aceptar con la cuenta dueña de la hoja.
-4. Copiar la URL que termina en `/exec` y pegarla en `ENDPOINT`, en `app.js`. Volver a publicar.
-
-El script valida los datos, guarda cada correo una sola vez y atiende un registro a la vez.
-
-La URL no es un secreto, pero cualquiera que la tenga puede enviar registros: la trampa para bots
-del formulario y la validación del script filtran lo básico.
+La llave del almacenamiento la puso Vercel en el proyecto (`BLOB_READ_WRITE_TOKEN`); no está en el código.
 
 ## Medir de dónde llega la gente
 

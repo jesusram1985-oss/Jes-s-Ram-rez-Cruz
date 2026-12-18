@@ -79,8 +79,21 @@ Ahora son 10 archivos; para actualizar hay que publicarlos todos.
 
 **Hoja de registros (18-12-2026).** Creada en el Google Drive de Jesús: «FLUYE SPORT 360 · Registros
 de fundadores», con pestaña Resumen (fórmulas: total, cuántos pagarían, reparto por precio) y pestaña
-Registros. Zona horaria Bogotá. Falta pegar el script, publicarlo como aplicación web y poner la URL en
-`app.js`. Hasta entonces los registros llegan solo por WhatsApp.
+Registros. Zona horaria Bogotá. Las fórmulas del Resumen usan columnas completas (`C:C`, `F:F`) porque
+agregar filas corría los rangos `C2:C` y dejaba de contar.
+
+**Registros automáticos (18-12-2026).** Se descartó Apps Script porque Google exige que Jesús autorice
+con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jesús:
+
+- Almacenamiento privado Vercel Blob «fluye-sport-360-registros», conectado al proyecto.
+- `api/registro.js` recibe el formulario: solo desde la misma página, máximo 4 KB, valida los datos,
+  descarta bots y guarda cada correo una sola vez (el archivo se llama con un hash del correo).
+- `api/exportar.js` entrega los registros como filas, pero solo en despliegues de vista previa, que
+  Vercel protege con inicio de sesión. En el sitio público responde 404.
+- Claude copia esas filas a la hoja de Google con el conector de Sheets.
+- Si el guardado falla, el formulario lleva a la persona a WhatsApp con sus datos.
+- Probado de punta a punta en una vista previa: guardar, repetido, otro sitio rechazado, exportar,
+  copiar a la hoja y borrar la prueba. La política de privacidad dice dónde se guardan los datos.
 
 ## Investigación del 18-12-2026
 
@@ -104,3 +117,4 @@ Registros. Zona horaria Bogotá. Falta pegar el script, publicarlo como aplicaci
 - Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un
   servicio de información en la web: agregar uno como 6312 o 6399 antes de cobrar.
 - Leer la resolución de publicidad en coljuegos.gov.co.
+- Si llega spam al formulario: agregar una regla de límite de envíos en el firewall de Vercel.
