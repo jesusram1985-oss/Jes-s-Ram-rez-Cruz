@@ -73,6 +73,24 @@ inscrita en el RUT, que opera la marca FLUYE SPORT 360. Los datos de contacto sa
 `privacidad.html` (no se copian aquí). El texto de autorización del formulario nombra al responsable. El WhatsApp de la landing es el número
 colombiano (18-12-2026).
 
+**Credibilidad y seguridad (18-12-2026).** Se agregaron ícono, página 404 propia, `robots.txt`,
+`sitemap.xml`, enlace canónico y el encabezado Cross-Origin-Opener-Policy. Verificado en vivo.
+Ahora son 10 archivos; para actualizar hay que publicarlos todos.
+
+## Investigación del 18-12-2026
+
+- **API-Football:** su página de cobertura lista para Colombia Primera A, Primera B, Copa Colombia,
+  Superliga y Liga Femenina. No dice qué tan completa está cada una: hay que confirmarlo con el plan
+  gratis (100 consultas al día) antes de pagar.
+- **Alternativa de datos:** TheStatsAPI dice cubrir la Primera A desde 2020 con estadísticas de
+  jugadores y de equipos, y xG. Es fuente del mismo proveedor, sin verificar.
+- **CIIU:** la 6399 es «Otras actividades de servicio de información n.c.p.» y la 6312 es «Portales
+  web». La que más encaja es la 6399; la decisión es de la contadora.
+- **Coljuegos:** la Resolución 20250017074 de 2025 trata solo de rifas, no aplica. Hay noticias de un
+  proyecto de ley que limitaría a los menores el acceso a sitios de «pronósticos deportivos» y la
+  publicidad de apuestas, pero no se confirmó cuál está vigente. Mientras tanto: mayores de 18 solamente,
+  sin enlaces de afiliado a casas de apuestas y sin la palabra «pronósticos» en anuncios.
+
 ## Pendiente
 
 - Buscar "FLUYE SPORT 360" en SIPI (sipi.sic.gov.co) y las tarifas SIC 2026.

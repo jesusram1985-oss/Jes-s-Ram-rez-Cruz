@@ -38,3 +38,7 @@ Hallazgo: las actividades CIIU del RUT no cubren el servicio; revisar con la con
 
 ## [2026-12-18] decisión | FLUYE SPORT 360: WhatsApp colombiano
 La landing usa el número colombiano para el formulario y el pie de página. Publicada de nuevo.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: credibilidad de la landing e investigación
+Ícono, 404, robots, sitemap y un encabezado de seguridad más, publicados y verificados.
+Investigado: cobertura de la liga en API-Football, código CIIU 6399 y normas de Coljuegos.
