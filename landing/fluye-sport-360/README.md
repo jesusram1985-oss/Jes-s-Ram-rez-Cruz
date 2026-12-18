@@ -8,7 +8,9 @@ Sin dependencias ni build: HTML, CSS y JavaScript.
 | Archivo | Qué es |
 |---|---|
 | `index.html` | La landing |
-| `privacidad.html` | Política de datos (Ley 1581). **Faltan razón social, NIT, domicilio y fecha** |
+| `privacidad.html` | Política de datos (Ley 1581) |
+| `404.html` | Página para enlaces rotos |
+| `favicon.svg`, `robots.txt`, `sitemap.xml` | Ícono y archivos para buscadores |
 | `styles.css` | Estilos (paleta MOYETOS, Outfit + Manrope) |
 | `registro.js` | Validación del formulario, sin DOM (se prueba) |
 | `app.js` | Conecta el formulario con la página |
@@ -32,11 +34,15 @@ Luego abrir http://localhost:8080.
 Mientras `ENDPOINT` en `app.js` esté vacío, el formulario abre WhatsApp con los datos y la persona
 envía el mensaje. Para guardarlos automáticamente en una hoja de Google:
 
-1. Crear una hoja de cálculo en Google Drive (por ejemplo, "FLUYE SPORT 360 · Registros").
-2. Extensiones → Apps Script. Pegar el contenido de `apps-script/registro.gs` y guardar.
+1. Abrir la hoja "FLUYE SPORT 360 · Registros de fundadores" en Google Drive (ya creada, con las
+   pestañas Resumen y Registros).
+2. Extensiones → Apps Script. Borrar lo que haya, pegar el contenido de `apps-script/registro.gs` y guardar.
 3. Implementar → Nueva implementación → tipo "Aplicación web".
    Ejecutar como: yo. Quién tiene acceso: cualquier usuario.
-4. Copiar la URL que termina en `/exec` y pegarla en `ENDPOINT`, en `app.js`.
+   Google pide autorizar el acceso a la hoja: aceptar con la cuenta dueña de la hoja.
+4. Copiar la URL que termina en `/exec` y pegarla en `ENDPOINT`, en `app.js`. Volver a publicar.
+
+El script valida los datos, guarda cada correo una sola vez y atiende un registro a la vez.
 
 La URL no es un secreto, pero cualquiera que la tenga puede enviar registros: la trampa para bots
 del formulario y la validación del script filtran lo básico.

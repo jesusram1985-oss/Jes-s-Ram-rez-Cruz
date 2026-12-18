@@ -42,3 +42,7 @@ La landing usa el número colombiano para el formulario y el pie de página. Pub
 ## [2026-12-18] decisión | FLUYE SPORT 360: credibilidad de la landing e investigación
 Ícono, 404, robots, sitemap y un encabezado de seguridad más, publicados y verificados.
 Investigado: cobertura de la liga en API-Football, código CIIU 6399 y normas de Coljuegos.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: hoja de registros creada
+Hoja de Google con resumen automático. El script ahora evita correos repetidos y escrituras simultáneas.
+Pendiente: que Jesús publique el script y pase la URL.

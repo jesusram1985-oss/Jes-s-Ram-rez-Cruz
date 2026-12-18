@@ -18,27 +18,48 @@ function doPost(e) {
     if (datos.consentimiento !== true) return respuesta(false, 'sin consentimiento')
     if (!CORREO.test(String(datos.correo || ''))) return respuesta(false, 'correo inválido')
     if (PRECIOS.indexOf(String(datos.precio)) === -1) return respuesta(false, 'precio inválido')
+    if (String(datos.nombre || '').trim().length < 2) return respuesta(false, 'nombre inválido')
 
-    const libro = SpreadsheetApp.getActiveSpreadsheet()
-    const hoja = libro.getSheetByName(HOJA) || libro.insertSheet(HOJA)
-    if (hoja.getLastRow() === 0) {
-      hoja.appendRow(['Fecha', 'Nombre', 'Correo', 'WhatsApp', 'Equipo', 'Pagaría (COP)', 'Origen', 'Consentimiento'])
+    // Un registro a la vez: evita que dos envíos simultáneos se pisen.
+    const candado = LockService.getScriptLock()
+    if (!candado.tryLock(10000)) return respuesta(false, 'ocupado')
+    try {
+      return guardar(datos)
+    } finally {
+      candado.releaseLock()
     }
-    hoja.appendRow([
-      new Date(),
-      seguro(datos.nombre),
-      seguro(datos.correo).toLowerCase(),
-      seguro(datos.whatsapp),
-      seguro(datos.equipo),
-      Number(datos.precio),
-      seguro(datos.origen),
-      'Sí',
-    ])
-    return respuesta(true, 'ok')
   } catch (error) {
     console.error(error)
     return respuesta(false, 'error')
   }
+}
+
+function guardar(datos) {
+  const libro = SpreadsheetApp.getActiveSpreadsheet()
+  const hoja = libro.getSheetByName(HOJA) || libro.insertSheet(HOJA)
+  if (hoja.getLastRow() === 0) {
+    hoja.appendRow(['Fecha', 'Nombre', 'Correo', 'WhatsApp', 'Equipo', 'Pagaría (COP)', 'Origen', 'Consentimiento'])
+  }
+
+  // Un correo se guarda una sola vez.
+  const correo = seguro(datos.correo).toLowerCase()
+  const filas = hoja.getLastRow() - 1
+  if (filas > 0) {
+    const correos = hoja.getRange(2, 3, filas, 1).getValues().map(function (fila) { return String(fila[0]).toLowerCase() })
+    if (correos.indexOf(correo) !== -1) return respuesta(true, 'ya registrado')
+  }
+
+  hoja.appendRow([
+    new Date(),
+    seguro(datos.nombre),
+    correo,
+    seguro(datos.whatsapp),
+    seguro(datos.equipo),
+    Number(datos.precio),
+    seguro(datos.origen),
+    'Sí',
+  ])
+  return respuesta(true, 'ok')
 }
 
 function respuesta(ok, mensaje) {

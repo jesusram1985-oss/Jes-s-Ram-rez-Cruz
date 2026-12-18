@@ -77,6 +77,11 @@ colombiano (18-12-2026).
 `sitemap.xml`, enlace canónico y el encabezado Cross-Origin-Opener-Policy. Verificado en vivo.
 Ahora son 10 archivos; para actualizar hay que publicarlos todos.
 
+**Hoja de registros (18-12-2026).** Creada en el Google Drive de Jesús: «FLUYE SPORT 360 · Registros
+de fundadores», con pestaña Resumen (fórmulas: total, cuántos pagarían, reparto por precio) y pestaña
+Registros. Zona horaria Bogotá. Falta pegar el script, publicarlo como aplicación web y poner la URL en
+`app.js`. Hasta entonces los registros llegan solo por WhatsApp.
+
 ## Investigación del 18-12-2026
 
 - **API-Football:** su página de cobertura lista para Colombia Primera A, Primera B, Copa Colombia,
