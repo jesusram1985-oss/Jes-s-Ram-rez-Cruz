@@ -8,6 +8,9 @@ HTML, CSS y JavaScript sin build. Una sola dependencia (`@vercel/blob`) para gua
 | Archivo | Qué es |
 |---|---|
 | `index.html` | La landing |
+| `informe-final-2026-ii.html` | Informe de muestra real (final 2026-II) |
+| `enlaces.js` | Lleva la red de origen del informe al formulario (se prueba) |
+| `contenido-lanzamiento.md` | Publicaciones y mensaje de WhatsApp (no se publica en la web) |
 | `privacidad.html` | Política de datos (Ley 1581) |
 | `404.html` | Página para enlaces rotos |
 | `favicon.svg`, `robots.txt`, `sitemap.xml` | Ícono y archivos para buscadores |

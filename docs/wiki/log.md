@@ -54,3 +54,7 @@ Probado de punta a punta. Arreglado un error de la hoja: las fórmulas dejaban d
 ## [2026-12-18] consulta | FLUYE SPORT 360: marca en SIPI y actividad en el RUT
 SIPI no abrió desde fuera de Colombia ni con conexión colombiana; la búsqueda de marca sigue pendiente.
 Pasos oficiales de la DIAN para agregar la actividad 6399 al RUT anotados en la página del proyecto.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: informe de muestra y contenido de lanzamiento
+Publicado el informe de la final 2026-II con datos de ESPN. Listas 5 publicaciones y el mensaje de WhatsApp, con enlaces marcados por red.
+El informe pasa la red de origen al formulario para medir qué canal trae registros.

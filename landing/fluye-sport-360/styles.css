@@ -286,3 +286,16 @@ small[data-error]:empty { display: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Informe de muestra */
+.reporte { max-width: 46rem; margin: 0 auto; padding: 2rem 1.5rem var(--espacio-seccion); color: #d4d4d4; }
+.reporte h1 { font-size: clamp(2rem, 1.2rem + 3.6vw, 3.4rem); line-height: 1.02; color: var(--blanco); margin: 0 0 1.2rem; }
+.reporte h1 em { font-style: normal; color: var(--naranja); display: block; }
+.reporte h2 { font-size: 1.35rem; color: var(--blanco); margin: 2.8rem 0 0.6rem; }
+.bajada-reporte { font-size: 1.15rem; margin: 0 0 1rem; }
+.leyenda { display: flex; gap: 1.2rem; font-size: 0.9rem; margin: 0; }
+.informe.plano { transform: none; margin: 1.2rem 0 0; box-shadow: 0 30px 60px -40px rgba(37, 99, 235, 0.45); }
+.informe.plano::after { display: none; }
+.cierre { margin-top: 3.5rem; padding: 2rem; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--carbon); }
+.cierre h2 { margin-top: 0; }
+.ver-informe { display: inline-block; margin-top: 1rem; font-weight: 700; font-size: 0.92rem; }

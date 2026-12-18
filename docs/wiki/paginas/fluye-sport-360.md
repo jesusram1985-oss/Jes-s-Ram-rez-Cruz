@@ -121,6 +121,18 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
   («Otras actividades de servicio de información n.c.p.», Resolución DIAN 000114 de 2020). Lo confirma
   la contadora. Claude no puede hacerlo: requiere la identidad de Jesús.
 
+## Semana 2: informe de muestra y contenido (18-12-2026)
+
+- Publicado el informe real de la final 2026-II (Santa Fe remonta a Bucaramanga): `/informe-final-2026-ii.html`.
+  Datos de la ficha de equipos de ESPN de la ida y la vuelta, cruzados con la crónica del partido.
+  Se dejó fuera la posesión porque las fuentes no coincidían.
+- La landing enlaza al informe desde su tarjeta de ejemplo.
+- El informe pasa la red de origen al formulario. Por ejemplo, `?utm_source=instagram` se guarda como `informe-instagram`.
+- 5 publicaciones (Instagram, TikTok, Facebook) y el mensaje de WhatsApp listos en
+  `landing/fluye-sport-360/contenido-lanzamiento.md`, con un enlace marcado por red. Ninguno dice
+  "apuestas", "pronósticos" ni "BetPlay".
+- Producción actual: `dpl_6yhppNoBkakgdNydNsNYLdgUwR7h`, con los 16 archivos verificados.
+
 ## Pendiente
 
 - Buscar "FLUYE" y "FLUYE SPORT 360" en SIPI desde Colombia (sipi.sic.gov.co no abre desde fuera) y las tarifas SIC 2026.
@@ -129,4 +141,5 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
 - Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un
   servicio de información en la web: agregar uno como 6312 o 6399 antes de cobrar.
 - Leer la resolución de publicidad en coljuegos.gov.co.
+- Publicar el contenido de la semana 2 y revisar la columna Origen de la hoja tras 7 días.
 - Si llega spam al formulario: agregar una regla de límite de envíos en el firewall de Vercel.
