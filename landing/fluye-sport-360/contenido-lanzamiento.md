@@ -108,3 +108,47 @@ https://fluye-sport-360.vercel.app/?utm_source=instagram-fundadores#reservar
 
 En la hoja "FLUYE SPORT 360 · Registros de fundadores", la columna **Origen** dice de dónde llegó cada
 persona, por ejemplo `informe-instagram`, `informe-tiktok`, `informe-whatsapp` o `instagram-fundadores`.
+
+---
+
+# Superliga 2027 (Junior vs Santa Fe) · publicar entre el 13 y el 19 de enero
+
+Informe: https://fluye-sport-360.vercel.app/informe-superliga-2027.html
+Antes de publicar, revisa que el informe ya tenga las nóminas de enero (Claude lo actualiza).
+
+## 6. Instagram (carrusel) · una semana antes de la ida
+
+**Texto:**
+
+Junior y Santa Fe, otra vez en la Superliga. Pero no llegan igual.
+
+En el segundo semestre de 2026:
+• Santa Fe en El Campín: 6 ganados, 3 empatados y solo 1 perdido.
+• Junior de visitante: 8 puntos de 30 posibles.
+• En Barranquilla, los dos partidos de 2026 entre ellos terminaron 1-1.
+
+¿La ida sale pareja y todo se define en Bogotá? Los números completos, en el enlace de la bio 👇
+
+#FútbolColombiano #Superliga #Junior #SantaFe #DatosDeFútbol
+
+**Enlace para la bio:** https://fluye-sport-360.vercel.app/informe-superliga-2027.html?utm_source=instagram
+
+## 7. TikTok y Facebook · dos días antes de la ida
+
+**Guion o texto:**
+
+"Junior perdió solo 1 de 9 partidos en casa el semestre pasado… pero empató 5.
+Santa Fe en El Campín perdió solo uno en todo el semestre.
+Por eso esta Superliga se puede definir en la vuelta. Te lo explicamos con datos."
+
+**Enlaces:**
+- TikTok (perfil): https://fluye-sport-360.vercel.app/informe-superliga-2027.html?utm_source=tiktok
+- Facebook: https://fluye-sport-360.vercel.app/informe-superliga-2027.html?utm_source=facebook
+
+## Mensaje de WhatsApp para la Superliga
+
+> ⚽ Junior vs Santa Fe por la Superliga: ¿cómo llegan? Hice el informe con los números de local, de visitante y de lo que pasó entre ellos en 2026.
+>
+> 👉 https://fluye-sport-360.vercel.app/informe-superliga-2027.html?utm_source=whatsapp
+>
+> Si quieres recibir la versión actualizada antes de la ida, reserva gratis tu cupo desde ahí.

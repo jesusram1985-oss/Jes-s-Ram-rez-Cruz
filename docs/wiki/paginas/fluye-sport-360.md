@@ -131,7 +131,12 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
 - 5 publicaciones (Instagram, TikTok, Facebook) y el mensaje de WhatsApp listos en
   `landing/fluye-sport-360/contenido-lanzamiento.md`, con un enlace marcado por red. Ninguno dice
   "apuestas", "pronósticos" ni "BetPlay".
-- Producción actual: `dpl_6yhppNoBkakgdNydNsNYLdgUwR7h`, con los 16 archivos verificados.
+- Segundo informe: previa de la Superliga 2027, Junior vs Santa Fe (`/informe-superliga-2027.html`).
+  La ida es el 20 de enero en el Metropolitano y la vuelta el 27 de enero en El Campín (Deportes RCN, 17-12-2026).
+  Usa la tabla y los resultados del segundo semestre de 2026 (Wikipedia, cotejada con AS/Opta). Local y visitante son cálculo propio.
+  Avisa que las nóminas cambian en enero. Hay un recordatorio para actualizarlo el 14-01-2027.
+- La Liga 2027-I aún no tiene calendario oficial: Dimayor debe confirmarlo, se habla del 22 de enero.
+- Producción actual: `dpl_ACWQ919CShBkjnVFJwHHg596DHan`, con los 17 archivos verificados.
 
 ## Pendiente
 

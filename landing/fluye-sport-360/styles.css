@@ -298,4 +298,10 @@ small[data-error]:empty { display: none; }
 .informe.plano::after { display: none; }
 .cierre { margin-top: 3.5rem; padding: 2rem; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--carbon); }
 .cierre h2 { margin-top: 0; }
-.ver-informe { display: inline-block; margin-top: 1rem; font-weight: 700; font-size: 0.92rem; }
+.ver-informe { display: block; margin-top: 1rem; font-weight: 700; font-size: 0.92rem; }
+.aviso-datos { margin: 1.6rem 0 0; padding: 1rem 1.2rem; border-left: 3px solid var(--naranja); background: rgba(255, 107, 0, 0.08); border-radius: 0 10px 10px 0; }
+.aviso-datos p { margin: 0; font-size: 0.95rem; }
+.otro-informe { margin: 1.5rem 0 0; font-weight: 700; }
+.informe-datos dd { flex-shrink: 0; }
+.informe-datos dd b { white-space: nowrap; }
+.ver-informe + .ver-informe { margin-top: 0.5rem; }

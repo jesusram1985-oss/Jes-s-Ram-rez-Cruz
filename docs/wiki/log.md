@@ -58,3 +58,7 @@ Pasos oficiales de la DIAN para agregar la actividad 6399 al RUT anotados en la 
 ## [2026-12-18] decisión | FLUYE SPORT 360: informe de muestra y contenido de lanzamiento
 Publicado el informe de la final 2026-II con datos de ESPN. Listas 5 publicaciones y el mensaje de WhatsApp, con enlaces marcados por red.
 El informe pasa la red de origen al formulario para medir qué canal trae registros.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: informe previo de la Superliga 2027
+Publicada la previa Junior vs Santa Fe con los números de local y visitante del segundo semestre de 2026.
+Agregadas 2 publicaciones y un mensaje de WhatsApp. Recordatorio el 14-01-2027 para actualizar las nóminas.
