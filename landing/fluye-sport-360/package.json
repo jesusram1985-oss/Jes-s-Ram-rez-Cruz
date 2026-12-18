@@ -1,0 +1,8 @@
+{
+  "name": "fluye-sport-360-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -57,6 +57,13 @@ con $500.000 COP. NO-GO todavía para programar la app.** No se ha gastado ni co
 - Regla de salida: GO con ≥10 clientes de pago + uso recurrente + datos licenciables; PIVOT si hay interés
   sin pago; STOP si no hay demanda, el CAC pasa de $40.000 o los datos no se pueden licenciar.
 
+## Semana 1: landing (18-12-2026)
+
+Hecha en `landing/fluye-sport-360/` (HTML estático, sin dependencias). Incluye el formulario de reserva
+de cupo de fundador, la pregunta de cuánto pagaría, la autorización de datos y la política de privacidad
+(borrador). Mientras no se configure Google Sheets, los registros llegan por WhatsApp. Falta publicarla
+en Vercel y completar razón social, NIT y domicilio en la política.
+
 ## Pendiente
 
 - Buscar "FLUYE SPORT 360" en SIPI (sipi.sic.gov.co) y las tarifas SIC 2026.

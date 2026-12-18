@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLUYE SPORT 360 · El fútbol colombiano, explicado con datos</title>
+  <meta name="description" content="Informes en español sobre el fútbol colombiano: cómo llega cada equipo, qué jugadores están rindiendo y por qué. Reserva gratis tu cupo de fundador.">
+  <meta property="og:title" content="FLUYE SPORT 360">
+  <meta property="og:description" content="El fútbol colombiano, explicado con datos. Reserva gratis tu cupo de fundador.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="#">FLUYE <span>SPORT 360</span></a>
+    <a class="boton boton-chico" href="#reservar">Reservar cupo</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="etiqueta">Inteligencia deportiva · Datos · Tecnología</p>
+        <h1>El fútbol colombiano, <em>explicado con datos.</em></h1>
+        <p class="bajada">Informes en español antes de cada fecha: cómo llega cada equipo, qué jugadores están rindiendo y por qué. Cada dato con su fuente y su fecha.</p>
+        <div class="acciones">
+          <a class="boton" href="#reservar">Reservar mi cupo de fundador</a>
+          <span class="nota">Gratis. Sin tarjeta.</span>
+        </div>
+      </div>
+
+      <article class="informe" aria-label="Ejemplo de informe con datos ficticios">
+        <p class="informe-aviso">Ejemplo con datos ficticios</p>
+        <h2 class="informe-titulo">Equipo Rojo <span>vs</span> Equipo Azul</h2>
+        <dl class="informe-datos">
+          <div><dt>Goles a favor (últimos 5)</dt><dd><b class="rojo">9</b><b class="azul">4</b></dd></div>
+          <div><dt>Tiros a puerta por partido</dt><dd><b class="rojo">5,2</b><b class="azul">3,1</b></dd></div>
+          <div><dt>Goles recibidos de visitante</dt><dd><b class="rojo">7</b><b class="azul">3</b></dd></div>
+        </dl>
+        <div class="informe-lectura">
+          <p class="informe-ia">Lectura</p>
+          <p>El Rojo llega con mejor ataque, pero 6 de sus 9 goles fueron en casa y este partido lo juega de visitante, donde recibe más de lo que marca.</p>
+        </div>
+        <p class="informe-fuente">Fuente: proveedor de datos · Actualizado: fecha del informe</p>
+      </article>
+    </section>
+
+    <section class="seccion">
+      <h2>Qué vas a recibir</h2>
+      <div class="tarjetas">
+        <article><h3>Análisis del partido</h3><p>Cómo llega cada equipo: forma reciente, local y visitante, y lo que dicen los números más allá del marcador.</p></article>
+        <article><h3>Rendimiento de jugadores</h3><p>Quién está en racha, quién bajó y cuántos minutos está jugando de verdad.</p></article>
+        <article><h3>Comparador 360</h3><p>Pon a dos jugadores o dos equipos lado a lado, con la misma vara.</p></article>
+        <article><h3>Explicado en palabras simples</h3><p>La IA traduce las estadísticas a español claro. Si un dato es poco confiable, te lo decimos.</p></article>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <h2>Cómo funciona</h2>
+      <ol class="pasos">
+        <li><b>Reservas tu cupo.</b> Es gratis y toma un minuto.</li>
+        <li><b>Recibes informes de muestra</b> por WhatsApp o Telegram durante la fecha.</li>
+        <li><b>Decides.</b> Si te sirven, eliges la membresía fundadora. Si no, no pagas nada.</li>
+      </ol>
+    </section>
+
+    <section class="seccion fundador">
+      <div>
+        <h2>Membresía fundadora</h2>
+        <p>Los primeros en reservar tendrán un precio especial de lanzamiento, que se mantiene mientras sigan suscritos.</p>
+        <p class="precio">$14.900 <span>COP al mes · precio previsto</span></p>
+        <p class="nota">Hoy no cobramos nada. Te avisamos antes de abrir los pagos.</p>
+      </div>
+    </section>
+
+    <section class="seccion no-somos">
+      <h2>Lo que FLUYE SPORT 360 <em class="no">no</em> es</h2>
+      <ul>
+        <li>No es una casa de apuestas ni recibe dinero para apostar.</li>
+        <li>No vende pronósticos ni promete resultados o ganancias.</li>
+        <li>No inventa datos: cada cifra lleva su fuente y su fecha, y los datos pueden tener errores.</li>
+      </ul>
+    </section>
+
+    <section class="seccion reservar" id="reservar">
+      <h2>Reserva tu cupo de fundador</h2>
+      <form id="registro" novalidate>
+        <label>Nombre
+          <input name="nombre" autocomplete="name" required maxlength="120">
+          <small data-error="nombre"></small>
+        </label>
+        <label>Correo
+          <input name="correo" type="email" autocomplete="email" required maxlength="120">
+          <small data-error="correo"></small>
+        </label>
+        <label><span>WhatsApp <span class="opcional">(opcional)</span></span>
+          <input name="whatsapp" type="tel" autocomplete="tel" placeholder="+57 300 000 0000" maxlength="20">
+          <small data-error="whatsapp"></small>
+        </label>
+        <label><span>¿De qué equipo eres? <span class="opcional">(opcional)</span></span>
+          <input name="equipo" maxlength="120">
+        </label>
+        <fieldset>
+          <legend>¿Cuánto pagarías al mes por informes así?</legend>
+          <label class="opcion"><input type="radio" name="precio" value="0"> No pagaría</label>
+          <label class="opcion"><input type="radio" name="precio" value="14900"> $14.900</label>
+          <label class="opcion"><input type="radio" name="precio" value="29900"> $29.900</label>
+          <label class="opcion"><input type="radio" name="precio" value="49900"> $49.900</label>
+          <small data-error="precio"></small>
+        </fieldset>
+        <label class="trampa" aria-hidden="true">Empresa <input name="empresa" tabindex="-1" autocomplete="off"></label>
+        <label class="consentimiento">
+          <input type="checkbox" name="consentimiento" value="si">
+          <span>Autorizo a FLUYE a tratar mis datos para enviarme informes y novedades de FLUYE SPORT 360, según la <a href="privacidad.html">política de privacidad</a>. Puedo retirar mi autorización cuando quiera.</span>
+        </label>
+        <small data-error="consentimiento"></small>
+        <button class="boton" type="submit">Reservar mi cupo</button>
+        <p id="estado" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="seccion faq">
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Cuesta algo reservar?</summary><p>No. Reservar es gratis y no pedimos tarjeta.</p></details>
+      <details><summary>¿Qué ligas cubren?</summary><p>Empezamos con el fútbol profesional colombiano. Libertadores, Champions y ligas europeas vienen después, según lo que pidan los fundadores.</p></details>
+      <details><summary>¿Esto es para apostar?</summary><p>No. Es información y análisis deportivo. No recibimos apuestas ni prometemos resultados.</p></details>
+      <details><summary>¿Qué hacen con mis datos?</summary><p>Los usamos solo para enviarte informes y novedades. No los vendemos. Todo está en la <a href="privacidad.html">política de privacidad</a>.</p></details>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="logo">FLUYE <span>SPORT 360</span></p>
+    <p>Una unidad de FLUYE · <a href="mailto:fluyesecuoya@gmail.com">fluyesecuoya@gmail.com</a> · <a href="https://wa.me/18096615720">WhatsApp</a> · <a href="privacidad.html">Privacidad</a></p>
+    <p class="nota">Contenido informativo, no dirigido a menores de edad. FLUYE SPORT 360 no recibe apuestas.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

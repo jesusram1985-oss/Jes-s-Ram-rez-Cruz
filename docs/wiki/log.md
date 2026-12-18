@@ -22,3 +22,8 @@ Se guardan el plan inicial y el estudio de viabilidad de ChatGPT en fuentes/. Cl
 precios de API-Football, FootyStats, Outlier y Props.cash, y los términos de licencia de
 API-Football. Nueva página fluye-sport-360 con la versión unificada y 8 correcciones.
 Veredicto: GO para validar con $500.000; NO-GO para programar la app todavía.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: landing de la semana 1
+Se construye la landing estática en landing/fluye-sport-360 (9 pruebas del formulario en verde).
+Sin la palabra "BetPlay" ni escudos; el informe de ejemplo usa equipos ficticios.
+Registros: WhatsApp por ahora, Google Sheets con Apps Script cuando se configure.
