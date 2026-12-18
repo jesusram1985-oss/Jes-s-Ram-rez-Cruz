@@ -68,10 +68,16 @@ NIT y domicilio en la política.
 de Vercel de FLUYE). Producción es pública; las versiones de prueba piden inicio de sesión en Vercel.
 Web Analytics activado. Para actualizarla: volver a publicar los 6 archivos de la carpeta.
 
+**Privacidad completa (18-12-2026).** El responsable del tratamiento es Jesús, como persona natural
+inscrita en el RUT, que opera la marca FLUYE SPORT 360. Los datos de contacto salen del RUT y están en
+`privacidad.html` (no se copian aquí). El texto de autorización del formulario nombra al responsable.
+
 ## Pendiente
 
 - Buscar "FLUYE SPORT 360" en SIPI (sipi.sic.gov.co) y las tarifas SIC 2026.
 - Confirmar en la API (endpoint `leagues`) qué tan completa es la Liga BetPlay: jugadores, estadísticas, temporadas.
 - Preguntar a Dimayor por los derechos de datos para un producto de pago.
-- Confirmar los códigos CIIU con la contadora.
+- Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un
+  servicio de información en la web: agregar uno como 6312 o 6399 antes de cobrar.
+- Decidir si el WhatsApp de la landing pasa del número de República Dominicana al colombiano.
 - Leer la resolución de publicidad en coljuegos.gov.co.

@@ -31,3 +31,7 @@ Registros: WhatsApp por ahora, Google Sheets con Apps Script cuando se configure
 ## [2026-12-18] decisión | FLUYE SPORT 360: landing publicada
 Publicada en https://fluye-sport-360.vercel.app con encabezados de seguridad activos y Web Analytics.
 Se quitó la protección de Vercel de producción (quedó solo en las versiones de prueba).
+
+## [2026-12-18] decisión | FLUYE SPORT 360: política de privacidad completa
+Responsable: Jesús como persona natural (datos del RUT). Publicada de nuevo en Vercel.
+Hallazgo: las actividades CIIU del RUT no cubren el servicio; revisar con la contadora antes de cobrar.
