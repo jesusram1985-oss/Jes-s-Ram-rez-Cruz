@@ -70,7 +70,8 @@ Web Analytics activado. Para actualizarla: volver a publicar los 6 archivos de l
 
 **Privacidad completa (18-12-2026).** El responsable del tratamiento es Jesús, como persona natural
 inscrita en el RUT, que opera la marca FLUYE SPORT 360. Los datos de contacto salen del RUT y están en
-`privacidad.html` (no se copian aquí). El texto de autorización del formulario nombra al responsable.
+`privacidad.html` (no se copian aquí). El texto de autorización del formulario nombra al responsable. El WhatsApp de la landing es el número
+colombiano (18-12-2026).
 
 ## Pendiente
 
@@ -79,5 +80,4 @@ inscrita en el RUT, que opera la marca FLUYE SPORT 360. Los datos de contacto sa
 - Preguntar a Dimayor por los derechos de datos para un producto de pago.
 - Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un
   servicio de información en la web: agregar uno como 6312 o 6399 antes de cobrar.
-- Decidir si el WhatsApp de la landing pasa del número de República Dominicana al colombiano.
 - Leer la resolución de publicidad en coljuegos.gov.co.

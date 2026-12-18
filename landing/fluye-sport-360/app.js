@@ -2,7 +2,7 @@ import { validarRegistro, normalizarRegistro, mensajeWhatsApp } from './registro
 
 // URL de la app web de Google Apps Script (ver README). Vacía = el registro se envía por WhatsApp.
 const ENDPOINT = ''
-const WHATSAPP = '18096615720'
+const WHATSAPP = '573147089359'
 
 const form = document.querySelector('#registro')
 const estado = document.querySelector('#estado')

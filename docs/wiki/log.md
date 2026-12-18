@@ -35,3 +35,6 @@ Se quitó la protección de Vercel de producción (quedó solo en las versiones 
 ## [2026-12-18] decisión | FLUYE SPORT 360: política de privacidad completa
 Responsable: Jesús como persona natural (datos del RUT). Publicada de nuevo en Vercel.
 Hallazgo: las actividades CIIU del RUT no cubren el servicio; revisar con la contadora antes de cobrar.
+
+## [2026-12-18] decisión | FLUYE SPORT 360: WhatsApp colombiano
+La landing usa el número colombiano para el formulario y el pie de página. Publicada de nuevo.
