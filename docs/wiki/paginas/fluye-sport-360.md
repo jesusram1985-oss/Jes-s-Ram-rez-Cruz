@@ -61,8 +61,12 @@ con $500.000 COP. NO-GO todavía para programar la app.** No se ha gastado ni co
 
 Hecha en `landing/fluye-sport-360/` (HTML estático, sin dependencias). Incluye el formulario de reserva
 de cupo de fundador, la pregunta de cuánto pagaría, la autorización de datos y la política de privacidad
-(borrador). Mientras no se configure Google Sheets, los registros llegan por WhatsApp. Falta publicarla
-en Vercel y completar razón social, NIT y domicilio en la política.
+(borrador). Mientras no se configure Google Sheets, los registros llegan por WhatsApp. Falta completar razón social,
+NIT y domicilio en la política.
+
+**Publicada el 18-12-2026 en https://fluye-sport-360.vercel.app** (proyecto `fluye-sport-360`, cuenta
+de Vercel de FLUYE). Producción es pública; las versiones de prueba piden inicio de sesión en Vercel.
+Web Analytics activado. Para actualizarla: volver a publicar los 6 archivos de la carpeta.
 
 ## Pendiente
 
