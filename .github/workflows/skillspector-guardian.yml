@@ -1,0 +1,90 @@
+# Guardián 24/7 de skills con NVIDIA SkillSpector (https://github.com/NVIDIA/SkillSpector)
+# Corre en GitHub, no en el PC: nunca bloquea comandos locales de Claude.
+# Revisa .claude/ (skills, agentes, comandos, reglas) en cada cambio y una vez al día.
+# Si encuentra algo nuevo y grave, el job falla y GitHub te avisa por correo.
+name: Guardián de skills (SkillSpector)
+
+on:
+  push:
+    branches: [main]
+    paths: [".claude/**", ".skillspector-baseline.yaml", ".github/workflows/skillspector-guardian.yml"]
+  pull_request:
+    paths: [".claude/**", ".skillspector-baseline.yaml", ".github/workflows/skillspector-guardian.yml"]
+  schedule:
+    - cron: "0 10 * * *" # todos los días, 10:00 UTC (6:00 a. m. en RD)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: skillspector-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SKILLSPECTOR_VERSION: "2.14.0"
+  TARGET: ".claude"
+  BASELINE: ".skillspector-baseline.yaml"
+
+jobs:
+  escanear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Instalar SkillSpector (versión fija)
+        run: python -m pip install --disable-pip-version-check "skillspector==${SKILLSPECTOR_VERSION}"
+
+      - name: Escanear (solo análisis estático, sin enviar código a ningún LLM)
+        id: scan
+        shell: bash
+        run: |
+          set +e
+          if [ ! -d "$TARGET" ]; then
+            echo "No hay carpeta $TARGET: nada que vigilar." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          args=(scan "$TARGET" --no-llm --format json --output report.json --report markdown=report.md)
+          if [ -f "$BASELINE" ]; then args+=(--baseline "$BASELINE"); fi
+          skillspector "${args[@]}"
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          {
+            echo "## Guardián SkillSpector"
+            echo
+            if [ -f report.json ]; then
+              jq -r '"- Riesgo: \(.risk_assessment.score)/100 (\(.risk_assessment.severity))",
+                     "- Recomendación: \(.risk_assessment.recommendation)",
+                     "- Hallazgos nuevos: \(.issues|length) · aceptados en baseline: \(.suppressed_count)",
+                     "- Cobertura: \(.analysis_completeness.coverage_percent)%"' report.json
+              echo
+              jq -r '.issues[] | "- **\(.severity)** \(.id) `\(.location.file):\(.location.start_line)`"' report.json | head -50
+            else
+              echo "El escaneo no generó reporte (código $code)."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit 0
+
+      - name: Guardar reporte
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: skillspector-report
+          path: |
+            report.json
+            report.md
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Alarma si hay hallazgos graves nuevos
+        if: steps.scan.outputs.code != '' && steps.scan.outputs.code != '0'
+        run: |
+          echo "::error::SkillSpector encontró un riesgo nuevo en .claude/ (código ${{ steps.scan.outputs.code }}). Revisa el resumen y el reporte."
+          exit 1

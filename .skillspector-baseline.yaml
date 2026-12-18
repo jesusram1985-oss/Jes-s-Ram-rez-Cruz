@@ -1,0 +1,391 @@
+# SkillSpector baseline — findings listed here are suppressed on future scans.
+# Edit 'reason' fields and add glob 'rules' as needed. See docs/SUPPRESSION.md.
+version: 2
+scanner_version: 2.14.0
+rules: []
+fingerprints:
+- hash: sha256:2870def56d2d26504405744fc162031af455ec1376ae188c1615789dd00621f1
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:858030f0204002df37d6b23c3d122f7bd8cf478eed0e326ce96a828a090c68ee
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:92c4230d7db267fc708ee66372426466f53daa9f218eb907e59687d8ff5ec66a
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:d68da38ef94d68f9e816b12e581cdbcbc1707a827730841228e8e874c4f72aec
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:58ab8c9d811151322642c19768cdc9df598e6fa39fe062cd70c695755a08d6d4
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:ff60298f33439b9e3a5e1ac98c34cfd847b62ca20cbd43922d77b602e0f26ad9
+  rule_id: RP1
+  file: agents/build-error-resolver.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:59fa8531ee19595d942c36061a8c7959b489807fb3262f28588a3bb2e871a859
+  rule_id: RP1
+  file: agents/doc-updater.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:be7158a21426957fd0a12eeaa130d3a4de442530b286679eaf9a1e62fc6d1a25
+  rule_id: RP1
+  file: agents/doc-updater.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:34c177fa48420432027c366c0cf1b0562cb0cccd0133b7593f72ecb7337eeefd
+  rule_id: RP1
+  file: agents/doc-updater.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a5f8c9f9b28affcd41c105d66ae44f457a3107994a4977eb3929231e60f40260
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:f7edc3cc5a74a280f16df39124491e67127a6882d4a8b91004c4d9fbb8f38961
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:21ea4fedb5ee0040e3155c85ce2b0cbd7158e3c267473851da9884122e6302bb
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:40829d042815b70c495d3603372777c7112911214e50211fb9d3c9459268d909
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:0a15e20cc0d2c91b216a7154523350c8daf46b2ba081ea1e03d3512b382c8d5f
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:b8fd1f9b9425d8290c4e5809895141d48e12be9e55804353cd3c3f33a8e9577f
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:3af6808f8450118844d707b2dd4a500c5f468a4537078c4d80a81015b4a58eec
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:e4fbe37dad9fef7d2bedaa68974de03bf2bf1b62ff6ff39861044a3c528a739e
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:5ec30b4f1a61ceec7a0d4d405ae5686fcde8050f79c6cf0592154416e4a343e7
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:b69bf38a0209fc03a8d5ff9ca4295a4ed01979c033d7a8a5b64583163dde715c
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:7bd8b9c3c79980b9854dc72b3aa320da92095fa28f94178d1388b880e3308ca1
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:b54225d844bfe589889e9cbb364de2f541403e07b33a64c34d23b7c632e9eb31
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:f9e2e59e602807dbc61ca485889c3ed8a1a2f602f3f8012dcf3e2708cfa951e9
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:5f67017e1c3a1fa2811c02870968deaaa253978d6900f300f9e631e0f79d1f45
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:1809e6af8a528716a2fb3d631da55b78ee7bef8c6366952e8e26708e7fcedd0b
+  rule_id: RP1
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:59143431eecf7d29d7f290969f50ab2a6bca0466bea88fae222ad886a7561d3a
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:4b3e1af187771d4d6d397ecc74b4d0fd3654e2c03575d79b8e3cedad22fe1b00
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:e8a5a0bc5d9de3fd8950e1cae54d8b0ba9bb478a1628dbfaefd988fffacbfce9
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:45649844d1b456daa6975b945bc82e80406d2d9cecb8a921e9b3f90f3a905eee
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:fe29b5273abe741d8a0eac63895184bfd0f1de0c3570db30073854fa9bec7dfe
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:d911225c3a7f44f6c313a263257830653012fb044bc72693aa9ea4a0bcdb5e04
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:1e29aef5385eca43f20a0761a0fb454d548021700b6905cc9de6d3b8ead6913b
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:cdf1368414c825d8833fc00e5b7d1c940164f473502d6f499cd3099c1c200cbc
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:935dedae27b0530199f48f390f94072bec9dc9fb34129f40a644c7323a3b2829
+  rule_id: RP1
+  file: agents/performance-optimizer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:94cbb26c5cd039b8d9689d37947eefdd77ea90d7dd839566562f670e31503813
+  rule_id: RP1
+  file: agents/refactor-cleaner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:c84a958de37bf5f900f68e312dfcfa05da028ed2622f15498745c09e16f22df8
+  rule_id: RP1
+  file: agents/refactor-cleaner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a01dee2be2c28f938cf7305c175487e425942041b610fed6e8cba8400f1fc93a
+  rule_id: RP1
+  file: agents/refactor-cleaner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:8f4f0d2a891dcff6dffd2d32c9ed35faa1f96bb69916f322833bd44458e9cb6a
+  rule_id: RP1
+  file: agents/refactor-cleaner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:99262d5b119a54413c3ed7422d6813f55a06fb91dee5f412e112c2fd2db43a28
+  rule_id: RP1
+  file: agents/security-reviewer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:9e46dbf77533eca44f8f525d6d24679e70f6d8e872552e7182ca3d5b9a105972
+  rule_id: RP1
+  file: commands/build-fix.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:1ee759cb0b8b80ddcec5a12a4afc887ad1ccfa4da34f5635106bdcecf4f66e58
+  rule_id: RP1
+  file: commands/code-review.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:e168e746ef18197dc9dc1c34a49034de351ca91d5b83ab3f0f8bb795e8d8c0df
+  rule_id: RP1
+  file: commands/refactor-clean.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:e17a0bf109a1c5faff5e4df93627a47e68152eb04912eb9f3b1e173375cb6324
+  rule_id: RP1
+  file: commands/refactor-clean.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:7832474d56ec9aca593599240976ad03ad2713906219e52b43a7f1a216c74826
+  rule_id: RP1
+  file: commands/refactor-clean.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:2808077788c908a3bd1f6c8f7d9b270a78a43006636c1e093571ac2e649779b3
+  rule_id: RP1
+  file: commands/security-scan.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:760923202d5ca4f20c8e82c1b6d0af45c70fc3edaaac53383249cf18315f8533
+  rule_id: RP1
+  file: commands/test-coverage.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:2324af09f95d235b839df3c642771a42f882882822007b113b5b99383d0364ce
+  rule_id: RP1
+  file: commands/test-coverage.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:77905656536eb891ef63f746159ba9f17d0b2bb19354d22619946e77976258c4
+  rule_id: RP1
+  file: skills/e2e-testing/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a4b69952e30482be8b3208b825688e180ed727162bc488271bbdebc428abe072
+  rule_id: RP1
+  file: skills/e2e-testing/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:993d3336d6e1ed0c21ed7fba6a503b1f0536943888355990026e0d1d56fd391a
+  rule_id: RP1
+  file: skills/e2e-testing/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a5285c03f1d5239ee7f3c1137e606d42eb77dad73c22e422b9c72b5e0a2753e0
+  rule_id: RP1
+  file: skills/e2e-testing/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:eec9d41cfc84d8e825404e4e78592d53b5360075a5f17445ac6bab0a9b234983
+  rule_id: RP1
+  file: skills/git-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:600d0d2c5fd600eb431d794ab8abb1d0a9bda3cfeeab55871c9efd03c62b43d3
+  rule_id: AS1
+  file: commands/code-review.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:d80de83aea8e2c865bfde9aedf3c5ebf205ad2e8ca8283201451708ff81bae84
+  rule_id: AS3
+  file: commands/security-scan.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a6a48d9f51925b0eb8c3dcaafa6ed181f4ac99bf161dc9e3a228e61661541133
+  rule_id: AS1
+  file: rules/common/git-workflow.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:4ad9ab6e6352460d440c072141ea4d1e18282a2688829668249b7436855bbd36
+  rule_id: AS1
+  file: rules/common/hooks.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:18b24ec21878064fbd345b98fe505831af05a32cbe6821cc09eeccdbbba05a99
+  rule_id: AS1
+  file: rules/common/performance.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:bd8abf7a8a7f2c9b89d2855b9c02d349ff3c0645e9ae9c61c0ece3562b5dd306
+  rule_id: AS1
+  file: rules/typescript/hooks.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:6f308fee57e9aa998d944d321b211dc49482fb83e0152ca04af5dbcf315eb748
+  rule_id: AS1
+  file: skills/search-first/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:254142aabd13e29ae51279e49a8655e01b69071956e955285e897a00706f04ef
+  rule_id: AS3
+  file: skills/search-first/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:455e97bd9808f18b513a9abcdbf0dbfd9cbeaccdfb060835b8fa267c369a8148
+  rule_id: AS1
+  file: skills/strategic-compact/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:854c98058a6ca377b1b17681cbeefeaa5dd299bd6c6cdccdbcdb63dad4b0ece1
+  rule_id: AS1
+  file: skills/strategic-compact/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:43c146e1063525e64948da8b5e25cd5fde09d641fcef75c74d1fb29c77cec4b8
+  rule_id: EA3
+  file: ECC-LICENSE
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:05116bbfe3570ac082c569cdd8d9d8d91da0356b771a032b90494b8073557b96
+  rule_id: EA4
+  file: agents/code-reviewer.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:3c285aa1c9cf6a4c008886da132ff456665ee8c45daa49331e0fdaf552e10190
+  rule_id: EA4
+  file: rules/common/code-review.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:794af5b722268c79cfa7ca41a788ed78f3b0518c22a094ef8d09b38638f9775e
+  rule_id: EA2
+  file: skills/search-first/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:37a62f260fe9ecdd7cfb6f5b6404f11fd760e21adf3b9ad5d262f21aa96de153
+  rule_id: MP2
+  file: agents/e2e-runner.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:a27a47a7d877725bae780b708129fb3c78be3c6c3ad40406c06613c7a8ede81e
+  rule_id: MP2
+  file: skills/strategic-compact/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:f20bb720572705cfd258c36a1ee15f0a2efde09481b4011238ba67bc589e739a
+  rule_id: OH1
+  file: skills/security-review/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:5308ccf09223c0f8306883dff339696fc685212ea243bbc5505c107b67166597
+  rule_id: PE3
+  file: skills/git-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:885a0903c70ca832acfaf867c9943cdb7358f7af540f248116048c75d5515b48
+  rule_id: RA2
+  file: commands/learn.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:ee3168325db2118ac5ad45a1ae54853c68810d6a9ee8a8ca267bdaf2b1025cb3
+  rule_id: RA2
+  file: commands/save-session.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:1a1e58abb2c0fef5a35f6e73709cc95fb8fce5380af0fab1a276466290ae2de1
+  rule_id: RA2
+  file: commands/save-session.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:127d7b851dc168e0405c7388508bc78a0db91bc23923f4c9a3699411a6cb573a
+  rule_id: SC2
+  file: skills/tdd-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:e447c88a59a16ffad4c6f448d13519575f0f0299b67818977dad9d1aa1570e1b
+  rule_id: TM1
+  file: commands/pr.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:49bf1aa000ac28ac8e96ec2db95c90e059aa7ba9638e961df0779a521e2063bd
+  rule_id: TM1
+  file: skills/git-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:aacf3dae013477c77b22e54e21aa45eabcbd8140ec44b12889216d684ee889f6
+  rule_id: TM1
+  file: skills/git-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
+- hash: sha256:8857ecadeeee12599a98ce698e6c61b7b3ac15a1108a2a22456d2398cf3feec7
+  rule_id: TM1
+  file: skills/git-workflow/SKILL.md
+  reason: "Revisado 2026-12-18: falsos positivos en documentaci\xF3n ECC (ejemplos\
+    \ de git push --force, menciones a settings.json y .env)"
