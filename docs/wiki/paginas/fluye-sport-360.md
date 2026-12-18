@@ -109,9 +109,21 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
   publicidad de apuestas, pero no se confirmó cuál está vigente. Mientras tanto: mayores de 18 solamente,
   sin enlaces de afiliado a casas de apuestas y sin la palabra «pronósticos» en anuncios.
 
+**Marca y RUT (18-12-2026).**
+
+- Marca: se intentó buscar «FLUYE», «FLUYE SPORT» y «FLUYE 360» en SIPI (SIC) con un navegador remoto,
+  primero desde fuera y luego con conexión colombiana. SIPI no cargó en ningún caso. La base mundial de
+  la OMPI (branddb.wipo.int) abrió pero no devolvió resultados legibles. **No hay respuesta todavía:**
+  no se sabe si la marca está libre. La búsqueda la debe hacer Jesús desde Colombia.
+- RUT: la DIAN confirma que la persona puede agregar actividades económicas en línea, sin costo, con su
+  Firma Electrónica (portal transaccional → Usuario registrado → Actualizar RUT, hoja 1, casillas 46-50).
+  Sin firma, con cita. Hay plazo de un mes desde que empieza la actividad. Código propuesto: 6399
+  («Otras actividades de servicio de información n.c.p.», Resolución DIAN 000114 de 2020). Lo confirma
+  la contadora. Claude no puede hacerlo: requiere la identidad de Jesús.
+
 ## Pendiente
 
-- Buscar "FLUYE SPORT 360" en SIPI (sipi.sic.gov.co) y las tarifas SIC 2026.
+- Buscar "FLUYE" y "FLUYE SPORT 360" en SIPI desde Colombia (sipi.sic.gov.co no abre desde fuera) y las tarifas SIC 2026.
 - Confirmar en la API (endpoint `leagues`) qué tan completa es la Liga BetPlay: jugadores, estadísticas, temporadas.
 - Preguntar a Dimayor por los derechos de datos para un producto de pago.
 - Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un

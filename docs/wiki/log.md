@@ -50,3 +50,7 @@ Pendiente: que Jesús publique el script y pase la URL.
 ## [2026-12-18] decisión | FLUYE SPORT 360: registros automáticos en Vercel
 Se cambió Apps Script por una función de Vercel con almacenamiento privado: no necesita pasos de Jesús.
 Probado de punta a punta. Arreglado un error de la hoja: las fórmulas dejaban de contar al agregar filas.
+
+## [2026-12-18] consulta | FLUYE SPORT 360: marca en SIPI y actividad en el RUT
+SIPI no abrió desde fuera de Colombia ni con conexión colombiana; la búsqueda de marca sigue pendiente.
+Pasos oficiales de la DIAN para agregar la actividad 6399 al RUT anotados en la página del proyecto.
