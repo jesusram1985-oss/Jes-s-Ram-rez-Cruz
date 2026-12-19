@@ -69,3 +69,7 @@ Elegido el canal de WhatsApp. Kit listo con foto, descripción y 4 publicaciones
 
 ## [2026-12-19] despliegue | FLUYE SPORT 360: botón del canal de WhatsApp
 Canal creado por Jesús. Botón "Seguir el canal en WhatsApp" en la página y en los dos informes, publicado en producción.
+
+## [2026-12-19] herramienta | FLUYE SPORT 360: página para publicar en el canal
+Página privada de claude.ai con los 4 primeros pasos del canal: copia textos e imágenes con un clic para pegarlos en WhatsApp Web.
+Claude no puede pulsar botones en el WhatsApp de Jesús, y conectar su WhatsApp a un navegador en la nube expondría todos sus chats.
