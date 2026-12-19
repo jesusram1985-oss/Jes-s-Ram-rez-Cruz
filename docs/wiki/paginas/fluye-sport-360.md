@@ -136,13 +136,14 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
   Usa la tabla y los resultados del segundo semestre de 2026 (Wikipedia, cotejada con AS/Opta). Local y visitante son cálculo propio.
   Avisa que las nóminas cambian en enero. Hay un recordatorio para actualizarlo el 14-01-2027.
 - La Liga 2027-I aún no tiene calendario oficial: Dimayor debe confirmarlo, se habla del 22 de enero.
-- Producción actual: `dpl_ACWQ919CShBkjnVFJwHHg596DHan`, con los 17 archivos verificados.
+- Producción actual: `dpl_DjSszj7Q1U4hPREmeMfgxBwvE2ef` (19-12-2026), con los 17 archivos verificados.
 - Imágenes para Instagram de los dos informes en `landing/fluye-sport-360/redes/` (carrusel e historia),
   generadas con `node redes/generar.cjs` a partir de `redes/piezas.cjs`.
 - Canal: se eligió un canal de WhatsApp (no Telegram) porque es lo que más se usa en Colombia y solo envía mensajes.
   El kit está en `landing/fluye-sport-360/canal-whatsapp.md`: nombre, descripción, foto (`redes/perfil-canal.png`),
   4 primeras publicaciones, máximo 3 mensajes por semana y enlaces con `?utm_source=canal-whatsapp`.
   Las reglas de canales de WhatsApp no permiten ofrecer bienes regulados, así que no se hablará de apuestas.
+- Canal creado el 19-12-2026: https://whatsapp.com/channel/0029VbE5cXbH5JLy2SQH2F3k. La página y los dos informes tienen el botón para seguirlo (test `canal.test.mjs`).
 
 ## Pendiente
 
@@ -152,6 +153,6 @@ con su propio clic. En su lugar, todo vive en Vercel y no requiere pasos de Jes�
 - Confirmar los códigos CIIU con la contadora. El RUT personal solo tiene 8692 y 8552, que no cubren un
   servicio de información en la web: agregar uno como 6312 o 6399 antes de cobrar.
 - Leer la resolución de publicidad en coljuegos.gov.co.
-- Crear el canal de WhatsApp desde el celular del número colombiano y pasar el enlace para ponerlo en la página.
+- Publicar en el canal la bienvenida (fijada), el informe de la final y la invitación a fundadores.
 - Publicar el contenido de la semana 2 y revisar la columna Origen de la hoja tras 7 días.
 - Si llega spam al formulario: agregar una regla de límite de envíos en el firewall de Vercel.

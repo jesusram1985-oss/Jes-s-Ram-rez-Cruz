@@ -305,3 +305,9 @@ small[data-error]:empty { display: none; }
 .informe-datos dd { flex-shrink: 0; }
 .informe-datos dd b { white-space: nowrap; }
 .ver-informe + .ver-informe { margin-top: 0.5rem; }
+/* Botón secundario hacia el canal de WhatsApp: contorno azul para no competir con "Reservar". */
+.boton-canal { background: transparent; color: var(--blanco); border: 2px solid var(--azul); }
+.boton-canal:hover { box-shadow: 0 10px 30px -10px var(--azul); }
+.cierre .boton-canal { display: table; margin-top: 0.75rem; white-space: nowrap; }
+.canal { margin: 1.5rem 0 0; color: var(--gris); }
+.canal .boton-canal { display: table; margin-top: 0.9rem; }

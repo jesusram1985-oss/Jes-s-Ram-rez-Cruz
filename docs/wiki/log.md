@@ -66,3 +66,6 @@ Agregadas 2 publicaciones y un mensaje de WhatsApp. Recordatorio el 14-01-2027 p
 ## [2026-12-19] decisión | FLUYE SPORT 360: imágenes y canal de WhatsApp
 Listas 10 imágenes para Instagram (carruseles e historias de los dos informes).
 Elegido el canal de WhatsApp. Kit listo con foto, descripción y 4 publicaciones; falta crearlo desde el celular.
+
+## [2026-12-19] despliegue | FLUYE SPORT 360: botón del canal de WhatsApp
+Canal creado por Jesús. Botón "Seguir el canal en WhatsApp" en la página y en los dos informes, publicado en producción.

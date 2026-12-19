@@ -13,6 +13,7 @@ No se permite ofrecer ni vender bienes regulados o restringidos, así que nada d
 
 ## Datos del canal
 
+- **Enlace:** https://whatsapp.com/channel/0029VbE5cXbH5JLy2SQH2F3k (creado el 19-12-2026)
 - **Nombre:** FLUYE SPORT 360
 - **Foto:** `redes/perfil-canal.png` (640x640, se recorta en círculo sin perder nada)
 - **Descripción** (copiar tal cual):
@@ -86,4 +87,4 @@ Publicar solo después de la actualización del 14 de enero, con los datos que q
 4. Toca **Crear canal**.
 5. Entra al canal, toca su nombre, **Compartir enlace**, y copia el enlace.
 
-Con ese enlace se agrega el botón "Sigue el canal" en la página y en los informes.
+Hecho: la página y los dos informes tienen el botón "Seguir el canal en WhatsApp" desde el 19-12-2026.
