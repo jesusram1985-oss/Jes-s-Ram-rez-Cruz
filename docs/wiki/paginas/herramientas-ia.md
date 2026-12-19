@@ -27,3 +27,10 @@
 - grill-me: https://github.com/mattpocock/skills (MIT)
 - LLM Wiki: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 - gstack: https://github.com/garrytan/gstack (MIT)
+
+## Protector de comandos de gstack (apagado en el PC)
+
+- El 19-12-2026 Jesús apagó el protector en el PC (`gstack-config set destructive_guard off`).
+- En Windows el revisor no lograba arrancar, así que pedía confirmación en cada comando, aun los inofensivos.
+- La app de Claude sigue pidiendo permiso antes de correr comandos.
+- Si se arregla el revisor en Windows, se puede volver a prender con `gstack-config set destructive_guard on`.

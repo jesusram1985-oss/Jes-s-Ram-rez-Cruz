@@ -73,3 +73,6 @@ Canal creado por Jesús. Botón "Seguir el canal en WhatsApp" en la página y en
 ## [2026-12-19] herramienta | FLUYE SPORT 360: página para publicar en el canal
 Página privada de claude.ai con los 4 primeros pasos del canal: copia textos e imágenes con un clic para pegarlos en WhatsApp Web.
 Claude no puede pulsar botones en el WhatsApp de Jesús, y conectar su WhatsApp a un navegador en la nube expondría todos sus chats.
+
+## [2026-12-19] decisión | PC: protector de comandos de gstack apagado
+Pedía confirmación en cada comando porque su revisor no arranca en Windows. Detalle en herramientas-ia.md.
