@@ -12,6 +12,8 @@ HTML, CSS y JavaScript sin build. Una sola dependencia (`@vercel/blob`) para gua
 | `informe-superliga-2027.html` | Informe previo de la Superliga 2027 (Junior vs Santa Fe) |
 | `enlaces.js` | Lleva la red de origen del informe al formulario (se prueba) |
 | `contenido-lanzamiento.md` | Publicaciones y mensaje de WhatsApp (no se publica en la web) |
+| `canal-whatsapp.md` | Kit del canal de WhatsApp: descripción, primeras publicaciones y ritmo (no se publica en la web) |
+| `redes/` | Imágenes para Instagram y foto del canal; se generan con `node redes/generar.cjs` y `node redes/avatar.cjs` |
 | `privacidad.html` | Política de datos (Ley 1581) |
 | `404.html` | Página para enlaces rotos |
 | `favicon.svg`, `robots.txt`, `sitemap.xml` | Ícono y archivos para buscadores |

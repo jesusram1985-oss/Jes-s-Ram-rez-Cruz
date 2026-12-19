@@ -62,3 +62,7 @@ El informe pasa la red de origen al formulario para medir qué canal trae regist
 ## [2026-12-18] decisión | FLUYE SPORT 360: informe previo de la Superliga 2027
 Publicada la previa Junior vs Santa Fe con los números de local y visitante del segundo semestre de 2026.
 Agregadas 2 publicaciones y un mensaje de WhatsApp. Recordatorio el 14-01-2027 para actualizar las nóminas.
+
+## [2026-12-19] decisión | FLUYE SPORT 360: imágenes y canal de WhatsApp
+Listas 10 imágenes para Instagram (carruseles e historias de los dos informes).
+Elegido el canal de WhatsApp. Kit listo con foto, descripción y 4 publicaciones; falta crearlo desde el celular.
